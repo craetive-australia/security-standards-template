@@ -76,8 +76,8 @@ exceptions:
     title: "Extended 14-Day Patch Testing Window for Core Financial Transaction Database Engine"
     justification: "Vendor-supplied kernel patch introduces breaking regression risks on high-throughput database storage engines; staging soak testing requires 10 calendar days."
     approved_by: "[CISO_NAME], Chief Information Security Officer"
-    approval_date: "2026-10-28"
-    expiration_date: "2026-11-25"
+    approval_date: "2026-12-15"
+    expiration_date: "2027-03-14"
     risk_level: "High"
     status: "active"
     compensating_controls:
