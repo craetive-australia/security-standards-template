@@ -1,0 +1,22 @@
+name: Security Scan (SAST, IaC, SCA & Secrets)
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
+jobs:
+  security:
+    uses: craetive-australia/.github/.github/workflows/security-scan.yml@v1
