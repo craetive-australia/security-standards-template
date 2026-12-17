@@ -1,0 +1,23 @@
+title = "Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Ignore build outputs, virtualenvs, lockfiles, and scanner outputs"
+paths = [
+  '''(^|/)\.venv/''',
+  '''(^|/)__pycache__/''',
+  '''(^|/)\.pytest_cache/''',
+  '''(^|/)dist/''',
+  '''(^|/)site/''',
+  '''(^|/)results/''',
+  '''(^|/)uv\.lock$'''
+]
+
+[[allowlists]]
+description = "False positive generic-api-key match on documentation prose ('secret scanning, Cosign/artifact') in historical commit"
+targetRules = ["generic-api-key"]
+condition = "AND"
+commits = ["aa8244399d654d8bc5eed9e955e3c14f54ad7f9f"]
+paths = ['''^tests/TEST_INFRA\.md$''']
