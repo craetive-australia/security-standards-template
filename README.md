@@ -105,7 +105,7 @@ security-standards-template/
 - **[uv](https://docs.astral.sh/uv/)** (Recommended): Fast Python package and version manager
   - Install on Windows (PowerShell): `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
   - Install on macOS / Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
-- **Python**: 3.10 or newer (automatically installed and managed by `uv python` if using `uv`)
+- **Python**: 3.12 or newer (automatically installed and managed by `uv python` if using `uv`)
 - **Git**: 2.30+
 - **Modern Web Browser**: Chrome, Firefox, Safari, or Edge
 
