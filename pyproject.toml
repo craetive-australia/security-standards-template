@@ -3,7 +3,7 @@ name = "security-standards-template"
 version = "1.0.0"
 description = "Compliance-as-Code Information Security Management System (ISMS) Template"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "mkdocs>=1.6.0,<2.0.0",
     "mkdocs-material>=9.8.3,<10.0.0",
